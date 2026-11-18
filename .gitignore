@@ -1,0 +1,12 @@
+# Backend secrets and environments
+.env
+__pycache__/
+venv/
+.pytest_cache/
+
+# Frontend massive folders
+node_modules/
+dist/
+.eslintcache/
+
+.vscode
